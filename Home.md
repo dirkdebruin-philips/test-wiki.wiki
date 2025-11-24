@@ -39,3 +39,8 @@ You can include **Markdown** inside the details block.
 - Anything else
 
 </details>
+
+```mermaid
+flowchart TD
+    A[Clock In] --> B{Divider}
+    B --> C[Output]
