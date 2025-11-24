@@ -13,13 +13,13 @@ _Italic wiki_.
 * Y
 * Z
 ***
-> A.
->> B.
->>> C.
+> A
+>> B
+>>> C
 >>
->> B.
+>> B
 >
-> A.  
+> A
 
 ***
 > **Warning:** Do not eat.
