@@ -15,10 +15,8 @@ _Italic wiki_.
 
 > A.  
 >> B.  
->>> C.  
-</blockquote>
->> D.  
-</blockquote>
+>>> C.  </blockquote>
+>> D.  </blockquote>
 > E.  
 
 > **Warning:** Do not eat.
