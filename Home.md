@@ -13,8 +13,8 @@ _Italic wiki_.
 * Y
 * Z
 
-> A.  
->> B.  
+> A.
+>> B.
 >>> C.  </blockquote>
 >> D.  </blockquote>
 > E.  
