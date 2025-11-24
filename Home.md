@@ -19,3 +19,16 @@ _Italic wiki_.
 
 
 ***
+
+<details>
+  <summary>Click to expand</summary>
+
+Your hidden text goes here.
+You can include **Markdown** inside the details block.
+
+- Lists  
+- Code blocks  
+- Images  
+- Anything else
+
+</details>
