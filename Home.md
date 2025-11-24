@@ -13,11 +13,11 @@ _Italic wiki_.
 * Y
 * Z
 
-> A
->> B
->> C
->> D
->>> E
+> A.  
+>> B.  
+>> C.  
+>> D.  
+>>> E.  
 
 > **Warning:** Do not eat.
 ***
