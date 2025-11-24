@@ -17,7 +17,8 @@ _Italic wiki_.
 >> B.
 >>> C.
 >>
->> D.</blockquote>
+>> D.
+>
 > E.  
 
 > **Warning:** Do not eat.
