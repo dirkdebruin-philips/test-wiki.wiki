@@ -1,4 +1,6 @@
 # Welcome to the test-wiki wiki!  
+## header 2
+### header 3
 **Bold wiki**.  
 _Italic wiki_.  
 `monospace wiki`
