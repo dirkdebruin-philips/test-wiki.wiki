@@ -15,7 +15,8 @@ _Italic wiki_.
 
 > A.
 >> B.
->>> C.</blockquote>
+>>> C.
+>>
 >> D.</blockquote>
 > E.  
 
