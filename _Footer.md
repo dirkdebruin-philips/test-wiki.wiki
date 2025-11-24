@@ -1,0 +1,1 @@
+No rights reserved. 2025
