@@ -17,7 +17,7 @@ _Italic wiki_.
 >> B
 >>> C
 >> D
-> E
+>>> E
 
 > **Warning:** Do not eat.
 ***
