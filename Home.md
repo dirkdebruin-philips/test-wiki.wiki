@@ -7,5 +7,9 @@ _Italic wiki_.
 2. two
 3. three
 
+* X
+* Y
+* Z
+
 
 ***
